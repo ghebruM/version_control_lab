@@ -22,4 +22,28 @@ public class Complex {
         this.real = real;
     }
     
+    public Complex add(Complex other) 
+    {
+        return new Complex(
+            this.real + other.real,
+            this.imaginary + other.imaginary
+        );
+    }
+    
+    /*
+    public Complex add(Complex other) 
+    {
+        return new Complex(this.real + other.real, this.imaginary + other.imaginary);
+    }
+    */
+    
+    /*
+    public Complex add(Complex other) 
+    {
+        return new Complex(this.real + other.getReal(), this.imaginary + other.getImaginary());
+    }
+    */
+    
+    
+    
 }
