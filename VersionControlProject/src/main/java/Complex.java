@@ -17,4 +17,9 @@ public class Complex {
         this.imaginary = imaginary;
     }
     
+    public Complex (double real)
+    {
+        this.real = real;
+    }
+    
 }
